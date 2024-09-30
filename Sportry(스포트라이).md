@@ -6,12 +6,12 @@
 
 ● 개발환경 - 기술스택  및 간단한 소개
 
-백엔드 기술스택
+▶ 백엔드 기술스택
 
 ![스포트라이백엔드기술스택](https://github.com/user-attachments/assets/39dbee52-081d-420f-a040-d12fe6cc007a)
 
 
-프론트엔드 기술스택
+▶ 프론트엔드 기술스택
 
 ![감자2팀프론트기술스택](https://github.com/user-attachments/assets/8c867431-5dfe-4932-a284-0437595d9fbd)
 
