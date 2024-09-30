@@ -1,5 +1,4 @@
-● 프로젝트 명<br/>    
-&ensp;- Sportry(스포트라이)
+● 프로젝트 명<br/>&ensp;&ensp;- Sportry(스포트라이)
 
 ● 팀원명<br/>
            - 김지현(팀장) 
