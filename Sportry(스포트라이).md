@@ -1,6 +1,6 @@
 ● 프로젝트 명<br/>&ensp;&ensp;- Sportry(스포트라이)
 
-● 팀원명<br/>&ensp;&ensp;- 김지현(팀장)<br/>&ensp;&ensp;- 201910566 이성주<br/>&ensp;&ensp;- 201910571 최동인
+● 팀원명<br/>&ensp;&ensp;- 202110646 김지현(팀장)<br/>&ensp;&ensp;- 201910566 이성주<br/>&ensp;&ensp;- 201910571 최동인
 
 ● 주제선정배경<br/>&ensp;&ensp;- Sport + try 의 합성어. 운동하는 사람들과 운동하려는 사람들을 이어주는 운동 종합 커뮤니티 사이트.<br/>&ensp;&ensp;&ensp;기존의 운동 종합커뮤니티가 없어 선정하게된 주제.
 
@@ -14,6 +14,8 @@
 ▶ 프론트엔드 기술스택
 
 ![감자2팀프론트기술스택](https://github.com/user-attachments/assets/8c867431-5dfe-4932-a284-0437595d9fbd)
+
+● 디자인<br/>&ensp;&ensp;https://www.figma.com/design/1Uuja9wT2UOz9XIfbVVjI5/%EB%94%94%EC%9E%90%EC%9D%B8?node-id=97-323&node-type=canvas&t=CS22ttb56SuVmJyG-0
 
 ● 시스템 구성도
 
